@@ -1,0 +1,139 @@
+{
+  "candidate": {
+    "full_name": "Yash Mandhare",
+    "email": "yash.m.code@gmail.com",
+    "phone": "+91-9511644727",
+    "location": "India",
+    "linkedin": "https://www.linkedin.com/in/yashmandhare1/",
+    "github": "https://github.com/Yasss333",
+    "portfolio_url": ""
+  },
+  "target_roles": [
+    "Full-Stack AI Developer",
+    "Backend AI Developer",
+    "Generative AI Developer",
+    "Junior Software Engineer",
+    "Full-Stack AI Developer Intern",
+    "Backend AI Developer Intern",
+    "Generative AI Intern"
+  ],
+  "archetypes": [
+    {
+      "name": "Full-Stack AI Developer",
+      "level": "Entry-level / Junior",
+      "fit": "primary"
+    },
+    {
+      "name": "Backend AI / Generative AI Developer",
+      "level": "Entry-level / Junior",
+      "fit": "primary"
+    },
+    {
+      "name": "Full-Stack / Backend / Generative AI Intern",
+      "level": "Internship",
+      "fit": "secondary"
+    }
+  ],
+  "narrative": {
+    "headline": "Full-Stack AI Developer seeking full-time jobs from June 2027, also open to paid internships",
+    "exit_story": "",
+    "superpowers": [
+      "Full-stack development with AI integration",
+      "Backend engineering",
+      "Quick learning and adaptation"
+    ],
+    "proof_points": [
+      {
+        "name": "AI Resume Builder",
+        "url": "https://resumeio-nine.vercel.app",
+        "hero_metric": "AI resume generation, ATS scoring and mock interviews"
+      },
+      {
+        "name": "DhanMitra",
+        "url": "https://youtu.be/zL3h2lrjEfA",
+        "hero_metric": "Multi-agent financial assistant with RAG"
+      },
+      {
+        "name": "AlgoRank",
+        "url": "https://algo-rank-333.vercel.app",
+        "hero_metric": "500+ algorithmic problems with multi-language code execution"
+      }
+    ]
+  },
+  "compensation": {
+    "target_range": "INR 10,00,000 per year (10 LPA) target; minimum and CTC/base split not specified",
+    "currency": "INR",
+    "location_flexibility": "Jobs: remote preferred; willing to relocate anywhere in India for INR 10 LPA or more, ranking Pune first, Mumbai second, Bengaluru/Bangalore third, then other Indian cities. Internships: full-time and strictly remote from India."
+  },
+  "location": {
+    "country": "India",
+    "city": "",
+    "timezone": "Asia/Kolkata",
+    "visa_status": "Authorized to work in India (self-reported); sponsorship elsewhere not specified",
+    "authorized_in": [
+      "India"
+    ]
+  },
+  "spend_tier": "standard",
+  "portals": {
+    "positive": [
+      "Full Stack",
+      "Full-Stack",
+      "Fullstack",
+      "Full-Stack AI Developer",
+      "Software Engineer",
+      "Software Developer",
+      "Junior Software Engineer",
+      "Associate Software Engineer",
+      "Graduate Software Engineer",
+      "SDE",
+      "Backend Developer",
+      "Backend Engineer",
+      "Frontend Developer",
+      "Frontend Engineer",
+      "AI Engineer",
+      "AI Developer",
+      "Generative AI",
+      "GenAI",
+      "LLM Engineer",
+      "MERN Developer",
+      "Full Stack Intern",
+      "Full-Stack Intern",
+      "AI Intern",
+      "AI Developer Intern",
+      "Software Engineer Intern",
+      "Software Development Intern",
+      "Backend Intern",
+      "Frontend Intern",
+      "MERN Intern",
+      "Generative AI Internship",
+      "AI Internship",
+      "Backend AI Developer",
+      "Backend AI Engineer",
+      "AI Backend",
+      "Generative AI Developer",
+      "Generative AI Intern",
+      "Gen AI",
+      "Backend AI Developer Intern"
+    ],
+    "negative": [
+      "word:Senior",
+      "word:Staff",
+      "word:Principal",
+      "word:Director",
+      "word:Manager",
+      "word:Head",
+      "word:VP"
+    ],
+    "countries": [
+      "India"
+    ],
+    "cities": [
+      "Pune",
+      "Mumbai",
+      "Bengaluru",
+      "Bangalore"
+    ],
+    "max_posting_age_days": 45
+  }
+}

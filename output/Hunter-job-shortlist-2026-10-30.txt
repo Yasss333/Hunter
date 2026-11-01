@@ -1,0 +1,99 @@
+HUNTER — JOB AND INTERNSHIP DISCOVERY
+Checked: 30 October 2026 (India time)
+
+Contact email for future applications: yash.m.code@gmail.com.
+Existing Codex sign-in kept unchanged. No login requests, emails, application
+submissions, subscriptions, or recruiter messages were initiated.
+
+Search preferences used
+- Full-time jobs first: full-stack AI, backend AI, GenAI, and suitable graduate
+  software engineering roles. Joining from June 2027; target INR 10 LPA.
+- Paid internships second: remote or Pune/Mumbai/Bengaluru, starting around
+  16 December 2026, six months, flexible 6–7 hours per day. Remote stipend
+  target INR 15–20k/month; onsite target INR 25k+/month.
+- December 2026 is inferred from the questionnaire's December start; exact
+  dates and the potential June 2027 internship/job overlap need resolution
+  before any commitment. Days per week have not been specified.
+
+FULL-TIME PRIORITY
+
+1. Stripe — Software Engineer, New Grad — Bengaluru
+   https://stripe.com/careers/listing/software-engineer-new-grad/8130876
+   Employer posting and Hunter liveness check: active.
+   Requires degree in CS or a directly related field by summer 2027, or
+   equivalent experience, and at most 18 months' professional experience
+   excluding internships. Accepts programming experience through projects
+   or coursework; JavaScript is among its languages.
+   Why it fits: 2027 graduation, JavaScript/backend projects, internships,
+   and evidence from AlgoRank and AI Resume Builder.
+   Gaps: employer must accept Electronics & Computer Science as related;
+   exact June joining date and compensation are not published. This is a
+   general software engineering role rather than a dedicated GenAI role.
+   Recommendation: strongest graduate-job lead in this search.
+
+2. Gradiante — GenAI & Agentic AI Developers / Interns — Bangalore,
+   hybrid/remote; full-time or internship, 0–2 years
+   https://gradiante.in/careers
+   Employer page lists role; Hunter liveness is UNCERTAIN because the
+   checker did not find a visible apply control. Treat as a watchlist lead.
+   Why it fits: Python, RAG, vector databases, APIs and agentic workflows
+   closely match DhanMitra and the candidate's stated skills.
+   Gaps: salary/stipend, paid status, working hours, duration and joining
+   date are not published. Flexible/part-time wording elsewhere on this
+   page belongs to a business-development role, not this technical role.
+   Published application route is email; no email was sent.
+
+INTERNSHIP RESEARCH LEAD — TERMS STILL NEED CONFIRMATION
+
+3. Drivetrain — Engineering Intern – Gen AI for FP&A Platform — India,
+   remote
+   https://jobs.lever.co/drivetrain/bc1c17bc-86ac-4f00-a1e3-0eb85aae4fdc
+   Employer ATS and Hunter liveness API: active.
+   Work involves RAG, agents, LLMs, enterprise automation and end-to-end
+   projects. Students in CS or related fields may apply.
+   Why it fits: DhanMitra is strong evidence for agents, RAG and financial
+   applications; AlgoRank supports DSA and backend fundamentals.
+   Gaps: no published stipend or explicit paid guarantee. Daily hours,
+   part-time eligibility, December start and six-month duration are unknown.
+   Remote/hybrid flexibility does not establish part-time working hours.
+   Recommendation: worthwhile technical lead, NOT a confirmed paid match.
+
+No internship in this shortlist has all paid, stipend, start-date, duration
+and workload requirements verified. No salary or stipend has been estimated.
+
+EXCLUDED OR HELD BACK
+
+- Swaniki Full-Stack Developer Intern: remote, flexible 3–8 hours/day and
+  technically relevant, but its detailed overview explicitly requires one
+  UNPAID probation month before six paid months. Excluded: paid-only rule.
+  https://swaniki.com/careers
+- Byteburst Software Engineering Intern: employer page says the application
+  period has closed. Excluded despite its INR 30,000/month advertised pay.
+  https://byteburst.io/careers
+- Alokknight Full-Stack Developer Intern and AI/ML Intern: employer pages
+  require 48 hours/week, Monday–Saturday, full-time. Older LinkedIn text
+  mentioning part-time differs from the current employer terms. Excluded
+  for the current flexible internship schedule.
+  https://alokknight.com/careers/full-stack-developer-intern
+  https://alokknight.com/careers/ai-ml-intern
+- Drivetrain Backend Engineer: requires at least three years' software
+  engineering experience. Excluded as an experienced role.
+  https://jobs.lever.co/drivetrain/e2aafad8-a785-4515-9e3f-2b4981b727b8
+- Eight raw Hunter scanner hits from Nortal, Volkswagen and BMW lack a
+  verified India/location/level fit. Retained separately, not promoted to
+  the candidate shortlist. Their open/closed status was not established.
+
+RESEARCH RECEIPT
+
+Hunter scanner: 95 scanned, 23 skipped; 14,401 raw postings, 14,392 filtered,
+1 duplicate, 8 raw additions, no scanner errors. These are discovery counts,
+not 8 suitable jobs. Employer-site research supplied the shortlist above.
+
+Hunter check-liveness.mjs --no-record checked four source URLs:
+- Stripe: active
+- Drivetrain internship: active via public ATS API
+- Swaniki careers: active, but excluded after reading unpaid terms
+- Gradiante careers: uncertain, content present without detected apply control
+
+Results saved locally in Hunter's pipeline/research data. Pending means
+further evaluation, not applied. All private candidate data remains local.

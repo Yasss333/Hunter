@@ -1,0 +1,187 @@
+{
+  "date": "2026-10-30",
+  "scope": "Additional full-time jobs; no new internship search",
+  "contactEmail": "yash.m.code@gmail.com",
+  "jobStart": "June 2027 remains unchanged; none of these new leads explicitly confirms this joining date",
+  "leads": [
+    {
+      "company": "AryavartaAI",
+      "title": "AI Integration Developer — Full Stack",
+      "url": "https://aryavartaai.com/careers",
+      "location": "WFH / any listed city",
+      "pay": "INR 6-14 LPA advertised for this role",
+      "liveness": "active",
+      "fit": "Employer lists Python and React; aligns with AI integration, DhanMitra and AI Resume Builder.",
+      "gaps": [
+        "Specific role experience requirements not published in the readable listing",
+        "Exact June 2027 start acceptance unknown",
+        "Exact offer and base/CTC split unknown"
+      ],
+      "priority": "technical-fit lead; eligibility unconfirmed"
+    },
+    {
+      "company": "AryavartaAI",
+      "title": "Python Backend Developer",
+      "url": "https://aryavartaai.com/careers",
+      "location": "WFH / any listed city",
+      "pay": "INR 5-12 LPA advertised for this role",
+      "liveness": "active",
+      "fit": "Employer lists Python and FastAPI, directly relevant to DhanMitra backend work.",
+      "gaps": [
+        "Specific role seniority/experience requirements unknown",
+        "Exact June 2027 start acceptance unknown",
+        "Exact offer and base/CTC split unknown"
+      ],
+      "priority": "technical-fit lead; eligibility unconfirmed"
+    },
+    {
+      "company": "Magentic AI",
+      "title": "Junior AI Engineer",
+      "url": "https://www.gomagentic.com/company/jobs/junior-ai-engineer",
+      "location": "Delhi / Remote",
+      "pay": "Not published",
+      "liveness": "active",
+      "fit": "0-2 years including internships; Python, DSA and AI project exposure fit parts of the profile.",
+      "gaps": [
+        "TensorFlow/PyTorch and model-training experience not documented",
+        "Exact June 2027 start acceptance unknown",
+        "Salary unpublished"
+      ],
+      "priority": "entry-level AI lead with ML skills gap"
+    },
+    {
+      "company": "Spektra Systems",
+      "title": "AI-Native Software Engineer – Trainee",
+      "url": "https://careers.spektrasystems.com/jobs/careers/627374000027511357/AI-Native-Web-Developer---Trainee",
+      "location": "Remote across India; may transition onsite",
+      "pay": "Not published",
+      "liveness": "uncertain: Hunter did not detect an apply control; separate read-only browser extraction shows full JD and an I'm interested control",
+      "fit": "Students/recent graduates and 0-1 year; JS/TS or Python, APIs, SQL, Git and React exposure. Projects count; no particular degree requirement.",
+      "gaps": [
+        "Hands-on personal AI coding-tool project use must be evidenced, not inferred from application-agent projects",
+        "Remote is not guaranteed permanently",
+        "General or EMEA shift; exact overlap unknown",
+        "Permanent/full-time contract classification, salary and June 2027 joining need confirmation"
+      ],
+      "priority": "fresher trainee lead; verify terms"
+    },
+    {
+      "company": "AiPrise",
+      "title": "Software Engineer I (Bangalore, India)",
+      "url": "https://jobs.ashbyhq.com/aiprise/3763c791-a387-4078-9ca4-00cbfbf9b1a6/",
+      "location": "Bengaluru, onsite per public ATS",
+      "pay": "Not published",
+      "liveness": "active via public ATS API",
+      "fit": "0-2 years; Python/Node, REST APIs, relational databases, Docker and backend/product engineering. Works on compliance orchestration and AI agent systems.",
+      "gaps": [
+        "Onsite fallback rather than remote priority",
+        "June 2027 joining not confirmed",
+        "Production ownership evidence needs checking",
+        "JD body also mentions in-person San Jose collaboration despite Bengaluru ATS metadata; clarify assigned office",
+        "Salary unpublished"
+      ],
+      "priority": "strong backend stack fit; office fallback"
+    },
+    {
+      "company": "OMAV Technology",
+      "title": "Java Full Stack Developer (Trainee)",
+      "url": "https://omavtech.com/careers/java-full-stack-developer-trainee-fresher-remote/",
+      "location": "Remote",
+      "pay": "Not published",
+      "liveness": "active",
+      "fit": "Fresher full-time role; React, APIs, SQL and Git are relevant.",
+      "gaps": [
+        "Core Java required but not documented in candidate profile",
+        "Graduation/2027 eligibility and June start unknown",
+        "Salary unpublished"
+      ],
+      "priority": "lower-priority Java stretch"
+    },
+    {
+      "company": "Kactii",
+      "title": "Junior Software / GenAI Engineer (Frontend + AI)",
+      "url": "https://wiki.kactii.com/junior-engineer.html",
+      "location": "Remote (Tamil Nadu, India)",
+      "pay": "Not published",
+      "liveness": "uncertain: readable employer wiki but no detected apply control",
+      "fit": "Fresh graduates; React, Python/Node, LangChain/LangGraph, RAG and vector retrieval are a close technical match.",
+      "gaps": [
+        "Tamil Nadu residency restriction unclear; candidate current city unspecified",
+        "Current hiring status not independently confirmed",
+        "Exact June 2027 start and pay unknown",
+        "Published application route is email; no email sent"
+      ],
+      "priority": "unconfirmed geographic/status lead"
+    },
+    {
+      "company": "APIWORX",
+      "title": "Junior API Developer — Integrations & Connectors",
+      "url": "https://www.apiworx.com/careers/junior-api-developer-integrations",
+      "location": "Remote; team includes Chennai but role does not explicitly list eligible countries",
+      "pay": "Not published",
+      "liveness": "active",
+      "fit": "TypeScript/Python, REST, Postgres, Git and backend integrations. 1-3 years requested but internships and serious side projects explicitly count.",
+      "gaps": [
+        "Cannot assume candidate meets the requested duration",
+        "India hiring eligibility not explicit for this specific role",
+        "June 2027 joining, hours and pay unknown"
+      ],
+      "priority": "conditional backend lead"
+    }
+  ],
+  "excludedOrHeld": [
+    {
+      "company": "Narix Labs",
+      "url": "https://www.narixlabs.com/careers/backend-engineer-junior",
+      "reason": "Contradictory remote-friendly header overridden by explicit Jaipur onsite-only statement; outside target office cities"
+    },
+    {
+      "company": "Nexvia",
+      "url": "https://www.nexviatechnologies.in/careers",
+      "reason": "Employer page now shows zero jobs; search snippet is stale"
+    },
+    {
+      "company": "APIWORX",
+      "url": "https://www.apiworx.com/careers/full-stack-developer-react-node-ipaas",
+      "reason": "Requires 4+ years production React experience despite matching stack"
+    },
+    {
+      "company": "Sedona Asia",
+      "url": "https://sedona.asia/careers/junior-genai-engineer",
+      "reason": "Degree completed or graduating within six months required; June 2027 is later than six months from this search. India remote authorization also unconfirmed"
+    },
+    {
+      "company": "WonderBotz",
+      "url": "https://wonderbotz.applytojob.com/apply/RbPIL43iH6/Junior-AI-Engineer",
+      "reason": "Good technical entry-level AI requirements but lists Ahmedabad without remote option; outside stated office cities"
+    },
+    {
+      "company": "Point72",
+      "reason": "Search surfaced institution-specific IIT campus roles; not assumed open to VESIT students"
+    },
+    {
+      "company": "PayPal/Xoom",
+      "reason": "2027 graduate snippet specifies conversions of existing 2026 interns, not a general fresher opening"
+    },
+    {
+      "company": "PROQAAI",
+      "url": "https://jobsalertx.com/jobs/dd110717-a5eb-4176-a1c4-80c54f33d1de",
+      "reason": "Aggregator says immediate full-time start; conflicts with June 2027. No employer-source match established"
+    }
+  ],
+  "limitations": "These are discovery leads, not fully qualified matches or offers. No new June-2027-confirmed role found in this pass. Salary figures are employer-advertised only; no estimates inserted.",
+  "actions": {
+    "emailsSent": 0,
+    "applicationsSubmitted": 0,
+    "loginRequests": 0,
+    "subscriptions": 0
+  },
+  "verification": {
+    "checkedUrls": 10,
+    "active": 7,
+    "uncertain": 3,
+    "expired": 0,
+    "method": "Hunter check-liveness.mjs --no-record plus direct employer text review; AiPrise JD fetched through public ATS API; Spektra full JD extracted with read-only browser-extract.mjs",
+    "caveat": "Counts include board and excluded role checks; not a count of fully eligible jobs"
+  }
+}

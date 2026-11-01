@@ -1,0 +1,135 @@
+HUNTER — ADDITIONAL FULL-TIME JOBS
+Checked: 30 October 2026
+
+Target: junior AI / full-stack / backend; remote preferred from India.
+Job joining remains June 2027. Target INR 10 LPA, not a hard minimum.
+Contact email remains yash.m.code@gmail.com.
+No emails, applications, subscriptions or login requests were initiated.
+
+IMPORTANT: None of the new leads explicitly confirms a June 2027 start.
+Keep them as future-joining research leads, not confirmed eligible openings.
+Employer-advertised salaries below are not guaranteed offers.
+
+1. AryavartaAI — AI Integration Developer — Full Stack
+https://aryavartaai.com/careers
+Workplace: WFH / any listed city
+Pay: INR 6-14 LPA advertised for this role
+Status: active
+Assessment: technical-fit lead; eligibility unconfirmed
+Why it may fit: Employer lists Python and React; aligns with AI integration, DhanMitra and AI Resume Builder.
+Check: Specific role experience requirements not published in the readable listing
+Check: Exact June 2027 start acceptance unknown
+Check: Exact offer and base/CTC split unknown
+
+2. AryavartaAI — Python Backend Developer
+https://aryavartaai.com/careers
+Workplace: WFH / any listed city
+Pay: INR 5-12 LPA advertised for this role
+Status: active
+Assessment: technical-fit lead; eligibility unconfirmed
+Why it may fit: Employer lists Python and FastAPI, directly relevant to DhanMitra backend work.
+Check: Specific role seniority/experience requirements unknown
+Check: Exact June 2027 start acceptance unknown
+Check: Exact offer and base/CTC split unknown
+
+3. Magentic AI — Junior AI Engineer
+https://www.gomagentic.com/company/jobs/junior-ai-engineer
+Workplace: Delhi / Remote
+Pay: Not published
+Status: active
+Assessment: entry-level AI lead with ML skills gap
+Why it may fit: 0-2 years including internships; Python, DSA and AI project exposure fit parts of the profile.
+Check: TensorFlow/PyTorch and model-training experience not documented
+Check: Exact June 2027 start acceptance unknown
+Check: Salary unpublished
+
+4. Spektra Systems — AI-Native Software Engineer – Trainee
+https://careers.spektrasystems.com/jobs/careers/627374000027511357/AI-Native-Web-Developer---Trainee
+Workplace: Remote across India; may transition onsite
+Pay: Not published
+Status: uncertain: Hunter did not detect an apply control; separate read-only browser extraction shows full JD and an I'm interested control
+Assessment: fresher trainee lead; verify terms
+Why it may fit: Students/recent graduates and 0-1 year; JS/TS or Python, APIs, SQL, Git and React exposure. Projects count; no particular degree requirement.
+Check: Hands-on personal AI coding-tool project use must be evidenced, not inferred from application-agent projects
+Check: Remote is not guaranteed permanently
+Check: General or EMEA shift; exact overlap unknown
+Check: Permanent/full-time contract classification, salary and June 2027 joining need confirmation
+
+5. AiPrise — Software Engineer I (Bangalore, India)
+https://jobs.ashbyhq.com/aiprise/3763c791-a387-4078-9ca4-00cbfbf9b1a6/
+Workplace: Bengaluru, onsite per public ATS
+Pay: Not published
+Status: active via public ATS API
+Assessment: strong backend stack fit; office fallback
+Why it may fit: 0-2 years; Python/Node, REST APIs, relational databases, Docker and backend/product engineering. Works on compliance orchestration and AI agent systems.
+Check: Onsite fallback rather than remote priority
+Check: June 2027 joining not confirmed
+Check: Production ownership evidence needs checking
+Check: JD body also mentions in-person San Jose collaboration despite Bengaluru ATS metadata; clarify assigned office
+Check: Salary unpublished
+
+6. OMAV Technology — Java Full Stack Developer (Trainee)
+https://omavtech.com/careers/java-full-stack-developer-trainee-fresher-remote/
+Workplace: Remote
+Pay: Not published
+Status: active
+Assessment: lower-priority Java stretch
+Why it may fit: Fresher full-time role; React, APIs, SQL and Git are relevant.
+Check: Core Java required but not documented in candidate profile
+Check: Graduation/2027 eligibility and June start unknown
+Check: Salary unpublished
+
+7. Kactii — Junior Software / GenAI Engineer (Frontend + AI)
+https://wiki.kactii.com/junior-engineer.html
+Workplace: Remote (Tamil Nadu, India)
+Pay: Not published
+Status: uncertain: readable employer wiki but no detected apply control
+Assessment: unconfirmed geographic/status lead
+Why it may fit: Fresh graduates; React, Python/Node, LangChain/LangGraph, RAG and vector retrieval are a close technical match.
+Check: Tamil Nadu residency restriction unclear; candidate current city unspecified
+Check: Current hiring status not independently confirmed
+Check: Exact June 2027 start and pay unknown
+Check: Published application route is email; no email sent
+
+8. APIWORX — Junior API Developer — Integrations & Connectors
+https://www.apiworx.com/careers/junior-api-developer-integrations
+Workplace: Remote; team includes Chennai but role does not explicitly list eligible countries
+Pay: Not published
+Status: active
+Assessment: conditional backend lead
+Why it may fit: TypeScript/Python, REST, Postgres, Git and backend integrations. 1-3 years requested but internships and serious side projects explicitly count.
+Check: Cannot assume candidate meets the requested duration
+Check: India hiring eligibility not explicit for this specific role
+Check: June 2027 joining, hours and pay unknown
+
+EXCLUDED / HELD BACK
+
+Narix Labs: Contradictory remote-friendly header overridden by explicit Jaipur onsite-only statement; outside target office cities
+https://www.narixlabs.com/careers/backend-engineer-junior
+
+Nexvia: Employer page now shows zero jobs; search snippet is stale
+https://www.nexviatechnologies.in/careers
+
+APIWORX: Requires 4+ years production React experience despite matching stack
+https://www.apiworx.com/careers/full-stack-developer-react-node-ipaas
+
+Sedona Asia: Degree completed or graduating within six months required; June 2027 is later than six months from this search. India remote authorization also unconfirmed
+https://sedona.asia/careers/junior-genai-engineer
+
+WonderBotz: Good technical entry-level AI requirements but lists Ahmedabad without remote option; outside stated office cities
+https://wonderbotz.applytojob.com/apply/RbPIL43iH6/Junior-AI-Engineer
+
+Point72: Search surfaced institution-specific IIT campus roles; not assumed open to VESIT students
+
+PayPal/Xoom: 2027 graduate snippet specifies conversions of existing 2026 interns, not a general fresher opening
+
+PROQAAI: Aggregator says immediate full-time start; conflicts with June 2027. No employer-source match established
+https://jobsalertx.com/jobs/dd110717-a5eb-4176-a1c4-80c54f33d1de
+
+RESEARCH RECEIPT
+Hunter liveness: 10 URLs checked; 7 active, 3 uncertain, 0 expired.
+Includes a board URL and excluded roles, not 7 fully qualified jobs.
+Spektra: checker uncertain; separate read-only extraction retrieved the full JD and an interested control.
+Active page status does not independently establish company legitimacy or offer terms.
+Eight leads saved in Hunter watchlist with all gaps; existing queues retained.
+Research data: Hunter/data/jobs-only-2026-10-30.json.

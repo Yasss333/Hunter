@@ -1,0 +1,30 @@
+HUNTER — CURRENT SEARCH PREFERENCES
+Saved for private repository sync: 1 November 2026
+
+Candidate: Yash Mandhare
+Application/contact email: yash.m.code@gmail.com
+
+FULL-TIME JOBS — PRIMARY GOAL
+Full-Stack AI Developer, Backend AI Developer, Generative AI Developer, and suitable junior/graduate software roles.
+Joining from June 2027; exact day unspecified. B.E. completion expected in 2027.
+Salary target INR 10 LPA; not a hard rejection floor for remote jobs.
+Remote preferred from India. Relocation anywhere in India for a job offering INR 10 LPA or more.
+Relocation city ranking: Pune, then Mumbai, then Bengaluru/Bangalore, then other Indian cities.
+A range reaching INR 10 LPA is not proof of an offer at that amount; verify actual pay and CTC/base split.
+
+INTERNSHIPS — SECONDARY GOAL
+Paid, FULL-TIME and STRICTLY REMOTE from India.
+Remote stipend target INR 15,000-20,000/month; no separately confirmed hard minimum.
+Six months from 16 December; 2026 inferred from the form and to be confirmed before a dated commitment.
+Exact employer hours, days/week, exams/NOC and commitment overlap need checking before acceptance.
+No unpaid probation, mandatory onsite days or relocation for internships.
+
+BOUNDARIES
+No emails, subscriptions, recruiter outreach, application submissions or new login requests.
+Keep existing Codex sign-in unchanged; it is distinct from the application/contact email.
+Explicit permission on 1 November 2026: sync preferences and job-search data to PRIVATE Yasss333/Hunter.
+API keys, tokens, passwords, credential/environment files, original PDFs, caches and old backups stay excluded.
+
+SOURCE AND FRESHNESS
+Current targeting: config/profile.yml, modes/_profile.md, modes/_brief.md and direct user clarifications.
+Dated research files are historical snapshots. Recheck job availability, pay and eligibility before applying.

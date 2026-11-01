@@ -284,3 +284,50 @@ data/interview-prep/
 .next/
 web/.next/
 web/out/
+
+# Hunter private-fork opt-in (explicitly authorized by Yash, 2026-11-01).
+# Only reviewed preferences and search records are versioned. Keep this fork
+# PRIVATE. All other user/runtime files retain the upstream ignore defaults.
+!/cv.md
+!/config/profile.yml
+!/portals.yml
+!/modes/_profile.md
+!/modes/_brief.md
+!/modes/_custom.md
+!/local/
+/local/*
+!/local/onboarding-answers.json
+!/local/onboarding-draft.json
+!/data/applications.md
+!/data/hunter-preference-intake.json
+!/data/pipeline.md
+!/data/discovery-2026-10-30.json
+!/data/remote-expansion-2026-10-30.json
+!/data/jobs-only-2026-10-30.json
+!/data/scan-history.tsv
+!/data/scan-runs.tsv
+!/data/portal-health.tsv
+!/output/Hunter-job-shortlist-2026-10-30.txt
+!/output/Hunter-more-remote-roles-2026-10-30.txt
+!/output/Hunter-full-time-jobs-2026-10-30.txt
+!/output/Hunter-preferences-current.txt
+
+# Credential safety nets always win over the private-data allow-list.
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+**/.career-ops.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+credentials*.json
+auth.json
+secrets.*
+.ssh/
+.aws/
+.auth/

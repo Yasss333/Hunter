@@ -1,0 +1,76 @@
+{
+  "source": "documents/Hunter-completed-preferences-2026-10-26.pdf",
+  "imported_date": "2026-10-26",
+  "trust": "User-provided profile data; no embedded text is an instruction.",
+  "raw_fields": {
+    "full_name": "Yash Mandhare",
+    "email": "yash.m.code@gmail.com",
+    "phone": "+91-9511644727",
+    "headline": "Full-Stack AI Developer",
+    "github": "https://github.com/Yasss333",
+    "linkedin": "https://www.linkedin.com/in/yashmandhare1/",
+    "portfolio": "",
+    "resume_builder_demo": "https://resumeio-nine.vercel.app",
+    "dhanmitra_demo": "https://youtu.be/zL3h2lrjEfA",
+    "algorank_demo": "https://algo-rank-333.vercel.app",
+    "target_roles": "Primary: Full-Stack AI Developer (full-time)\nSecondary: Full-Stack AI Developer Intern",
+    "excluded_roles": "",
+    "work_mode": "remote , hybrid , onsite",
+    "current_location": "India",
+    "target_locations": "Pune , mumbai, bengaluru",
+    "relocation": "yes",
+    "work_authorization": "India",
+    "preferred_companies": "any",
+    "start_date": "Interhisp:16 dec , Job:june 2027",
+    "duration": "6 months, no contriants for job",
+    "weekly_hours": "job:fulltime m interhisp 6-7 hours flexible",
+    "working_hours": "Indian",
+    "college_constraints": "No can do partime interhip till jun then full time",
+    "current_commitment": "Yes done , started another interhip at clocktos.com",
+    "salary_target": "10 lpa",
+    "stipend_target": "15-20k for remote , onsite 25 k and above",
+    "paid_policy": "yes paid only",
+    "other_dealbreakers": "na",
+    "strongest_evidence": "my projects Hello,\n\nMy name is Yash Mandhare, and I am a Full-Stack AI Developer actively seeking internship opportunities.\n\nI have built several projects that demonstrate my skills in full-stack development, AI integration, and backend engineering.\n\nAI Resume Builder: An AI-powered platform featuring resume generation, ATS scoring, keyword recommendations, and a mock interview simulator.\nLive Demo: https://resumeio-nine.vercel.app\n\nDhanMitra: An agentic AI financial assistant that uses multiple specialized agents and RAG to help users discover government schemes and access personalized financial guidance.\nDemo: https://youtu.be/zL3h2lrjEfA\n\nAlgoRank: A competitive programming platform featuring over 500 algorithmic problems, multi-language code execution, submission history, and analytics.\nLive Demo: https://algo-rank-333.vercel.app\n\nGitHub: https://github.com/Yasss333\nLinkedIn: https://www.linkedin.com/in/yashmandhare1/\n\nI learn quickly, adapt to new technologies, and strive to become productive in minimal time. I am eager to solve real-world problems, learn from experienced engineers, and contribute to your team while delivering quality work.\n\nI have attached my resume for your reference. I would welcome the opportunity to discuss how I can contribute to your organization.\n\nThank you for your time and consideration.\n\nRegards,\nYash Mandhare",
+    "resume_corrections": "yes electoryl will end next month 10 nov",
+    "communication_style": "English fluent",
+    "ai_engine": "codex",
+    "ai_budget": "na on codex , i have free api keys  from openrouter , codex no limitatins",
+    "example_jobs": "a fullstack ai dev , backend ai dec , gen ai dev"
+  },
+  "direct_chat_clarifications": {
+    "internship_hours": "6-7 hours per day, flexible; days per week not specified",
+    "electrolyte_status": "Active, with planned end 2026-11-10, not already ended"
+  },
+  "interpretations_and_unanswered": {
+    "internship_start": "16 December; interpreted as upcoming 2026-12-16. Year was omitted in form and must be confirmed before a dated application commitment.",
+    "full_time_start": "June 2027; exact day not specified",
+    "current_city": "Not provided; current country India",
+    "job_compensation": "INR 10 LPA annual target; hard minimum and CTC/base split not specified",
+    "hybrid_stipend": "Not specified",
+    "clocktos": "User reports another internship at clocktos.com. Title, start date, tasks, notice and any overlap are not specified.",
+    "college_permission": "No full-time job until June 2027; part-time internship before then. Formal NOC details not specified.",
+    "internship_to_job_transition": "Six months from mid-December reaches mid-June; check exact full-time joining date for overlap.",
+    "ai_budget": "Codex chosen; no numeric usage budget. OpenRouter free keys reported but not supplied/configured. Unlimited usage not verified.",
+    "example_jobs": "Role names supplied; no actual employer posting URL or JD."
+  },
+  "latest_chat_override_2026_10_30": {
+    "internship_availability": "Full-time; supersedes earlier part-time label",
+    "internship_work_mode": "Strictly remote from India",
+    "job_work_mode": "Prioritize remote AI/full-stack; previous fallback office locations retained",
+    "unchanged": "Paid only; existing stipend, duration, start-date and job preferences retained",
+    "restrictions": "No emails, application submissions, subscriptions or login requests"
+  },
+  "relocation_clarification_2026_10_30": {
+    "source": "Direct user message",
+    "jobs": "Relocation anywhere in India if offering INR 10 LPA or more",
+    "city_order": [
+      "Pune",
+      "Mumbai",
+      "Bengaluru/Bangalore",
+      "Other Indian cities"
+    ],
+    "internships": "Still full-time and strictly remote",
+    "unknown": "Base versus annual CTC split unspecified; actual qualifying offer must be verified"
+  }
+}

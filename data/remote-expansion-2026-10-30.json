@@ -1,0 +1,129 @@
+{
+  "date": "2026-10-30",
+  "mode": "employer-source discovery expansion",
+  "preferences": {
+    "internships": "Full-time, strictly remote from India, paid only; previous six-month duration, December 16 start and INR 15-20k/month target retained",
+    "jobs": "Remote preferred, junior AI/full-stack/backend; June 2027 availability, INR 10 LPA target",
+    "contactEmail": "yash.m.code@gmail.com",
+    "actionsProhibited": ["emails", "login requests", "application submissions", "subscriptions"]
+  },
+  "newLeads": [
+    {
+      "company": "Rezifi", "title": "Junior Full-stack Engineer",
+      "url": "https://rezifi.com/careers/junior-full-stack-engineer",
+      "type": "full-time job", "location": "Remote, India", "liveness": "active",
+      "pay": "Not published", "priority": "strong stack fit; future-joining watchlist",
+      "fit": "Freshers to 2 years; React, TypeScript, Node and Postgres. AI Resume Builder directly relates to its resume/ATS product; AlgoRank supports database/backend work.",
+      "gaps": ["June 2027 joining acceptance unpublished", "Salary unpublished", "Hono not documented in candidate profile"]
+    },
+    {
+      "company": "CodeVector", "title": "Junior Full-Stack Engineer",
+      "url": "https://www.codevector.in/careers",
+      "type": "full-time job", "location": "Remote India or Bengaluru", "liveness": "active",
+      "pay": "Not published", "priority": "stack fit; future-joining watchlist",
+      "fit": "0-3 years; TypeScript, Next.js, Remix and PostgreSQL; end-to-end product engineering.",
+      "gaps": ["June 2027 joining acceptance unpublished", "Salary unpublished", "Remix and Shopify GraphQL not documented", "Published application route is email; no email sent"]
+    },
+    {
+      "company": "Confer Solutions", "title": "Junior AI Engineer — Forward-Deployed / Agentic Systems",
+      "url": "https://confersolutions.ai/careers/junior-ai-engineer",
+      "type": "full-time job", "location": "Remote India", "liveness": "active",
+      "pay": "Not published", "priority": "conditional technical fit; future-joining watchlist",
+      "fit": "FastAPI, TypeScript, PostgreSQL, Docker, MCP and agent systems overlap with profile.",
+      "gaps": ["June 2027 joining acceptance unpublished", "Salary unpublished", "Requires daily US Central overlap; conflicts with Indian-hours preference unless acceptable overlap exists", "Multi-agent coding orchestration, OpenClaw/Hermes and Linux deployment screening evidence not confirmed; DhanMitra application agents do not establish coding-agent orchestration experience"]
+    },
+    {
+      "company": "Rezifi", "title": "AI Engineer",
+      "url": "https://rezifi.com/careers/ai-engineer",
+      "type": "full-time job", "location": "Remote India", "liveness": "active",
+      "pay": "Not published", "priority": "stretch watchlist",
+      "fit": "LLM integrations, structured outputs, evaluations, Python/TypeScript and resume tooling.",
+      "gaps": ["June 2027 joining acceptance unpublished", "Salary unpublished", "Requires LLM features used by real users; candidate usage/adoption evidence not established", "Browser automation experience not documented"]
+    },
+    {
+      "company": "Inferova", "title": "Full-Stack Developer Intern",
+      "url": "https://inferova.com/careers-fullstack",
+      "type": "internship", "location": "Remote India", "liveness": "active",
+      "pay": "Advertises competitive stipend; amount not published", "priority": "strong technical fit",
+      "fit": "React/Next.js, Node/Express, JS/TS, REST, authentication and SQL. Python/FastAPI and Docker are bonuses. Students in related engineering fields eligible.",
+      "gaps": ["Stipend must meet target; exact amount unknown", "Full-time hours not explicitly specified", "December 16 start acceptance unpublished"],
+      "duration": "3-6 months",
+      "applicationRoute": "Employer role page contains an upload form; not used"
+    },
+    {
+      "company": "Alokknight", "title": "AI/ML Intern",
+      "url": "https://alokknight.com/careers/ai-ml-intern",
+      "type": "internship", "location": "Remote option or Lucknow", "liveness": "active",
+      "pay": "Paid monthly stipend; amount not published", "priority": "strong AI fit; workload check",
+      "fit": "Python, LLM tool use, structured outputs, RAG, embeddings, vector databases and evaluation. DhanMitra is relevant evidence.",
+      "gaps": ["48 hours/week Monday-Saturday exceeds earlier 6-7 hour/day guidance; latest full-time availability makes role worth reviewing but exact workload acceptance is unconfirmed", "Exact stipend unknown", "December 16 start acceptance unpublished", "Django not documented"],
+      "duration": "3-6 months",
+      "applicationRoute": "Employer form advertises no account needed; not used"
+    },
+    {
+      "company": "Alokknight", "title": "Full-Stack Developer Intern",
+      "url": "https://alokknight.com/careers/full-stack-developer-intern",
+      "type": "internship", "location": "Remote option or Lucknow", "liveness": "active",
+      "pay": "Paid monthly stipend; amount not published", "priority": "good full-stack fit; workload check",
+      "fit": "Python/JS, REST, PostgreSQL, Docker and React/Next.js overlap; Django REST is a learning gap.",
+      "gaps": ["48 hours/week Monday-Saturday; confirm workload against earlier daily guidance", "Exact stipend unknown", "December 16 start acceptance unpublished", "Django REST not documented"],
+      "duration": "3-6 months",
+      "applicationRoute": "Employer form advertises no account needed; not used"
+    },
+    {
+      "company": "Zeqo", "title": "Founding Full Stack Engineer (Intern to FTE)",
+      "url": "https://www.zeqo.in/careers",
+      "type": "internship-to-FTE", "location": "Remote / Dehradun", "liveness": "active",
+      "pay": "INR 25,000/month minimum base advertised; project reimbursement separate", "priority": "stretch due to mobile requirement",
+      "fit": "React, Node/Python, FastAPI and PostgreSQL overlap.",
+      "gaps": ["React Native/Flutter and cross-platform mobile deployment required but undocumented", "Confirm remote option entails no mandatory office attendance", "Hours, duration and December start unpublished", "Published application route is email; no email sent"]
+    },
+    {
+      "company": "Neural City", "title": "Applied GenAI Intern",
+      "url": "https://www.neuralcity.in/applied-genai-intern",
+      "type": "internship", "location": "Remote; India-focused employer", "liveness": "active",
+      "pay": "Tentative INR 10,000-12,000/month; employer says higher for suitable fit", "priority": "lower pay backup",
+      "fit": "Python, RAG, agents, document intelligence; FastAPI and React are bonuses. Government/public-service theme relates to DhanMitra.",
+      "gaps": ["Advertised tentative stipend below INR 15-20k target; higher pay not guaranteed", "Full-time hours and December start unpublished"],
+      "duration": "4-6 months",
+      "applicationRoute": "Employer links Internshala; no login requested or application made"
+    },
+    {
+      "company": "Inferova", "title": "AI/ML Engineer Intern",
+      "url": "https://inferova.com/careers-ai-ml",
+      "type": "internship", "location": "Remote India", "liveness": "active",
+      "pay": "Advertises competitive stipend; amount not published", "priority": "ML stretch",
+      "fit": "Python, AI product integration and LLM evaluation overlap.",
+      "gaps": ["Must have PyTorch/TensorFlow/HuggingFace experience; not documented in candidate profile", "Model training/ML fundamentals evidence incomplete", "Exact stipend, hours and December start unpublished"],
+      "duration": "3-6 months"
+    },
+    {
+      "company": "ITMTB", "title": "Software Engineering Intern – AI",
+      "url": "https://www.itmtb.com/career/apply/software-engineering-intern--ai",
+      "type": "internship", "location": "Pune (Remote), explicitly full-time remote", "liveness": "uncertain: page content present but checker found no apply control",
+      "pay": "Explicitly paid; amount not published", "priority": "employer-listed research lead",
+      "fit": "0-1 year; Python, Node, React, SQL and software testing.",
+      "gaps": ["Late nights and some weekends expected; differs from Indian-hours preference", "Exact stipend, duration and December start unpublished", "Published application route is email; no email sent"]
+    },
+    {
+      "company": "Cehpoint", "title": "Full-Stack Developer Intern",
+      "url": "https://www.cehpoint.co.in/careers/full-stack-developer-intern",
+      "type": "internship", "location": "Remote India", "liveness": "uncertain: page content present but checker found no apply control",
+      "pay": "INR 10,000-20,000/month advertised", "priority": "hold for evaluation terms",
+      "fit": "Freshers/final year; React, Node/Express and PostgreSQL.",
+      "gaps": ["Five-working-day live technical milestone required before offer; evaluation pay/usage terms not published", "Lower end below stipend target", "Full-time hours, six-month duration and December start unpublished"],
+      "applicationRoute": "Institutional portal/email; no login requested and no action taken"
+    }
+  ],
+  "heldOrExcluded": [
+    {"company":"BreadButter","url":"https://bread-butter.notion.site/jd-full-stack-junior","reason":"Published Notion JD advertises INR 30-50k/month full-time remote internship, but immediate start conflicts with retained December start; ownership/current application route not independently established and Hunter liveness uncertain. Do not call a verified match."},
+    {"company":"TheInterviews","url":"https://www.theinterviews.ai/careers/software-engineering-intern-fullstack-india","reason":"Active remote India paid listing starts Nov/Dec but duration is about 12 weeks rather than six months, needs evening US-Pacific overlap, and screening uses an email magic link. No login/screening initiated."},
+    {"company":"Sentryline Labs","url":"https://in.linkedin.com/jobs/view/ai-engineer-intern-at-sentryline-labs-4423234967","reason":"Promising INR 25-30k remote AI listing, but no matching current employer careers page/ATS established. Not promoted as verified."},
+    {"company":"Devarya","url":"https://devaryasolutions.com/careers","reason":"Junior full-stack role asks 1+ year; candidate internships not assumed to meet it. June joining and pay unknown; other lower-gap leads prioritized."},
+    {"company":"Swaniki","url":"https://swaniki.com/careers","reason":"Still excluded because first month explicitly unpaid"},
+    {"company":"HackerRank","url":"https://job-boards.greenhouse.io/hackerrank/jobs/8229735","reason":"Prior research found full-time office attendance in Bengaluru; strictly remote requirement excludes it"}
+  ],
+  "verification": {"urlsChecked":14,"active":11,"uncertain":3,"expired":0,"method":"Hunter check-liveness.mjs --no-record, sequential browser checks; employer JD review separately","activeDoesNotEstablish":"Company legitimacy, guaranteed selection, final offer pay, or acceptance of candidate dates"},
+  "actions": {"emailsSent":0,"applicationsSubmitted":0,"loginsRequested":0,"subscriptions":0},
+  "limitations": "New job listings do not confirm June 2027 joining; keep them as future-joining watchlist leads. No candidate experience or salary was invented. Historical discovery files remain historical; latest preferences supersede them."
+}

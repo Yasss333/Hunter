@@ -1,0 +1,177 @@
+HUNTER — MORE REMOTE AI AND FULL-STACK OPPORTUNITIES
+Checked 30 October 2026
+
+Updated preference: paid, FULL-TIME internships, STRICTLY REMOTE from India.
+Unchanged: six months from 16 December (2026 inferred), INR 15-20k/month target.
+Job goal: remote preferred, junior AI/full-stack/backend, June 2027 start, INR 10 LPA target.
+Contact email: yash.m.code@gmail.com. No emails, logins, applications or subscriptions initiated.
+
+FULL-TIME JOB LEADS — FUTURE JOINING NOT CONFIRMED
+These employer listings fit parts of the profile, but do not confirm June 2027 joining.
+
+Rezifi — Junior Full-stack Engineer
+https://rezifi.com/careers/junior-full-stack-engineer
+full-time job | Remote, India | strong stack fit; future-joining watchlist
+Pay: Not published
+Verification: active
+Why it may fit: Freshers to 2 years; React, TypeScript, Node and Postgres. AI Resume Builder directly relates to its resume/ATS product; AlgoRank supports database/backend work.
+Check: June 2027 joining acceptance unpublished
+Check: Salary unpublished
+Check: Hono not documented in candidate profile
+
+CodeVector — Junior Full-Stack Engineer
+https://www.codevector.in/careers
+full-time job | Remote India or Bengaluru | stack fit; future-joining watchlist
+Pay: Not published
+Verification: active
+Why it may fit: 0-3 years; TypeScript, Next.js, Remix and PostgreSQL; end-to-end product engineering.
+Check: June 2027 joining acceptance unpublished
+Check: Salary unpublished
+Check: Remix and Shopify GraphQL not documented
+Check: Published application route is email; no email sent
+
+Confer Solutions — Junior AI Engineer — Forward-Deployed / Agentic Systems
+https://confersolutions.ai/careers/junior-ai-engineer
+full-time job | Remote India | conditional technical fit; future-joining watchlist
+Pay: Not published
+Verification: active
+Why it may fit: FastAPI, TypeScript, PostgreSQL, Docker, MCP and agent systems overlap with profile.
+Check: June 2027 joining acceptance unpublished
+Check: Salary unpublished
+Check: Requires daily US Central overlap; conflicts with Indian-hours preference unless acceptable overlap exists
+Check: Multi-agent coding orchestration, OpenClaw/Hermes and Linux deployment screening evidence not confirmed; DhanMitra application agents do not establish coding-agent orchestration experience
+
+Rezifi — AI Engineer
+https://rezifi.com/careers/ai-engineer
+full-time job | Remote India | stretch watchlist
+Pay: Not published
+Verification: active
+Why it may fit: LLM integrations, structured outputs, evaluations, Python/TypeScript and resume tooling.
+Check: June 2027 joining acceptance unpublished
+Check: Salary unpublished
+Check: Requires LLM features used by real users; candidate usage/adoption evidence not established
+Check: Browser automation experience not documented
+
+PAID / STIPEND-ADVERTISED REMOTE INTERNSHIPS
+
+A published paid stipend is not a guaranteed offer. Check each stated gap.
+
+Inferova — Full-Stack Developer Intern
+https://inferova.com/careers-fullstack
+internship | Remote India | strong technical fit
+Pay: Advertises competitive stipend; amount not published
+Duration: 3-6 months
+Verification: active
+Why it may fit: React/Next.js, Node/Express, JS/TS, REST, authentication and SQL. Python/FastAPI and Docker are bonuses. Students in related engineering fields eligible.
+Check: Stipend must meet target; exact amount unknown
+Check: Full-time hours not explicitly specified
+Check: December 16 start acceptance unpublished
+Application route: Employer role page contains an upload form; not used
+
+Alokknight — AI/ML Intern
+https://alokknight.com/careers/ai-ml-intern
+internship | Remote option or Lucknow | strong AI fit; workload check
+Pay: Paid monthly stipend; amount not published
+Duration: 3-6 months
+Verification: active
+Why it may fit: Python, LLM tool use, structured outputs, RAG, embeddings, vector databases and evaluation. DhanMitra is relevant evidence.
+Check: 48 hours/week Monday-Saturday exceeds earlier 6-7 hour/day guidance; latest full-time availability makes role worth reviewing but exact workload acceptance is unconfirmed
+Check: Exact stipend unknown
+Check: December 16 start acceptance unpublished
+Check: Django not documented
+Application route: Employer form advertises no account needed; not used
+
+Alokknight — Full-Stack Developer Intern
+https://alokknight.com/careers/full-stack-developer-intern
+internship | Remote option or Lucknow | good full-stack fit; workload check
+Pay: Paid monthly stipend; amount not published
+Duration: 3-6 months
+Verification: active
+Why it may fit: Python/JS, REST, PostgreSQL, Docker and React/Next.js overlap; Django REST is a learning gap.
+Check: 48 hours/week Monday-Saturday; confirm workload against earlier daily guidance
+Check: Exact stipend unknown
+Check: December 16 start acceptance unpublished
+Check: Django REST not documented
+Application route: Employer form advertises no account needed; not used
+
+Zeqo — Founding Full Stack Engineer (Intern to FTE)
+https://www.zeqo.in/careers
+internship-to-FTE | Remote / Dehradun | stretch due to mobile requirement
+Pay: INR 25,000/month minimum base advertised; project reimbursement separate
+Verification: active
+Why it may fit: React, Node/Python, FastAPI and PostgreSQL overlap.
+Check: React Native/Flutter and cross-platform mobile deployment required but undocumented
+Check: Confirm remote option entails no mandatory office attendance
+Check: Hours, duration and December start unpublished
+Check: Published application route is email; no email sent
+
+Neural City — Applied GenAI Intern
+https://www.neuralcity.in/applied-genai-intern
+internship | Remote; India-focused employer | lower pay backup
+Pay: Tentative INR 10,000-12,000/month; employer says higher for suitable fit
+Duration: 4-6 months
+Verification: active
+Why it may fit: Python, RAG, agents, document intelligence; FastAPI and React are bonuses. Government/public-service theme relates to DhanMitra.
+Check: Advertised tentative stipend below INR 15-20k target; higher pay not guaranteed
+Check: Full-time hours and December start unpublished
+Application route: Employer links Internshala; no login requested or application made
+
+Inferova — AI/ML Engineer Intern
+https://inferova.com/careers-ai-ml
+internship | Remote India | ML stretch
+Pay: Advertises competitive stipend; amount not published
+Duration: 3-6 months
+Verification: active
+Why it may fit: Python, AI product integration and LLM evaluation overlap.
+Check: Must have PyTorch/TensorFlow/HuggingFace experience; not documented in candidate profile
+Check: Model training/ML fundamentals evidence incomplete
+Check: Exact stipend, hours and December start unpublished
+
+ITMTB — Software Engineering Intern – AI
+https://www.itmtb.com/career/apply/software-engineering-intern--ai
+internship | Pune (Remote), explicitly full-time remote | employer-listed research lead
+Pay: Explicitly paid; amount not published
+Verification: uncertain: page content present but checker found no apply control
+Why it may fit: 0-1 year; Python, Node, React, SQL and software testing.
+Check: Late nights and some weekends expected; differs from Indian-hours preference
+Check: Exact stipend, duration and December start unpublished
+Check: Published application route is email; no email sent
+
+Cehpoint — Full-Stack Developer Intern
+https://www.cehpoint.co.in/careers/full-stack-developer-intern
+internship | Remote India | hold for evaluation terms
+Pay: INR 10,000-20,000/month advertised
+Verification: uncertain: page content present but checker found no apply control
+Why it may fit: Freshers/final year; React, Node/Express and PostgreSQL.
+Check: Five-working-day live technical milestone required before offer; evaluation pay/usage terms not published
+Check: Lower end below stipend target
+Check: Full-time hours, six-month duration and December start unpublished
+Application route: Institutional portal/email; no login requested and no action taken
+
+HELD BACK / EXCLUDED
+
+BreadButter: Published Notion JD advertises INR 30-50k/month full-time remote internship, but immediate start conflicts with retained December start; ownership/current application route not independently established and Hunter liveness uncertain. Do not call a verified match.
+https://bread-butter.notion.site/jd-full-stack-junior
+
+TheInterviews: Active remote India paid listing starts Nov/Dec but duration is about 12 weeks rather than six months, needs evening US-Pacific overlap, and screening uses an email magic link. No login/screening initiated.
+https://www.theinterviews.ai/careers/software-engineering-intern-fullstack-india
+
+Sentryline Labs: Promising INR 25-30k remote AI listing, but no matching current employer careers page/ATS established. Not promoted as verified.
+https://in.linkedin.com/jobs/view/ai-engineer-intern-at-sentryline-labs-4423234967
+
+Devarya: Junior full-stack role asks 1+ year; candidate internships not assumed to meet it. June joining and pay unknown; other lower-gap leads prioritized.
+https://devaryasolutions.com/careers
+
+Swaniki: Still excluded because first month explicitly unpaid
+https://swaniki.com/careers
+
+HackerRank: Prior research found full-time office attendance in Bengaluru; strictly remote requirement excludes it
+https://job-boards.greenhouse.io/hackerrank/jobs/8229735
+
+VERIFICATION RECEIPT
+Hunter checked 14 URLs: 11 active, 3 uncertain, 0 expired. Employer job text was reviewed separately.
+Active means the page appears to accept applications; it does not establish company legitimacy, selection or final terms.
+Three closer-fit active internships were added to Pending. Jobs and stretch leads were saved with their gaps.
+Alokknight internships were reconsidered because the new full-time availability supersedes the former part-time restriction.
+Existing Stripe and Drivetrain leads remain in Hunter; this file contains the expansion.
+All data is local. No candidate information was submitted to employers.

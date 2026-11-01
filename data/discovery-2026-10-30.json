@@ -1,0 +1,42 @@
+{
+  "date": "2026-10-30",
+  "mode": "discovery",
+  "contactEmail": "yash.m.code@gmail.com",
+  "restrictions": {"emails": false, "applications": false, "loginRequests": false},
+  "candidateSources": ["cv.md", "config/profile.yml", "modes/_profile.md", "modes/_brief.md", "modes/_custom.md", "direct user clarifications"],
+  "scanReceipt": {"scanned":95,"skipped":23,"found":14401,"filtered":14392,"duplicates":1,"added":8,"errors":[]},
+  "shortlist": [
+    {
+      "company": "Stripe", "title": "Software Engineer, New Grad",
+      "url": "https://stripe.com/careers/listing/software-engineer-new-grad/8130876",
+      "type": "full-time", "location": "Bengaluru", "liveness": "active",
+      "fit": "2027 graduate software role; JavaScript, projects and prior internships relevant",
+      "gaps": ["Acceptance of Electronics & Computer Science as related degree", "Exact June 2027 start", "Salary unpublished", "General software role, not dedicated GenAI"],
+      "recommendation": "priority evaluation"
+    },
+    {
+      "company": "Gradiante", "title": "GenAI & Agentic AI Developers / Interns",
+      "url": "https://gradiante.in/careers", "type": "full-time / internship",
+      "location": "Bangalore hybrid / remote", "liveness": "uncertain",
+      "fit": "Python, APIs, RAG, agents and vector databases; 0-2 years",
+      "gaps": ["Hunter could not detect apply control", "Pay and paid status unknown", "Hours and duration unknown", "Joining date unknown", "Published application route is email; no email permitted"],
+      "recommendation": "watchlist only"
+    },
+    {
+      "company": "Drivetrain", "title": "Engineering Intern – Gen AI for FP&A Platform",
+      "url": "https://jobs.lever.co/drivetrain/bc1c17bc-86ac-4f00-a1e3-0eb85aae4fdc",
+      "type": "internship", "location": "India remote", "liveness": "active via public ATS API",
+      "fit": "DhanMitra evidence for financial AI, RAG and agents; end-to-end project portfolio",
+      "gaps": ["Paid status and stipend unpublished", "Part-time eligibility and hours unknown", "December start unknown", "Six-month duration unknown"],
+      "recommendation": "research lead; not confirmed paid match"
+    }
+  ],
+  "excluded": [
+    {"company":"Swaniki","url":"https://swaniki.com/careers","reason":"Detailed application overview explicitly requires one unpaid probation month; violates paid-only preference"},
+    {"company":"Byteburst","url":"https://byteburst.io/careers","reason":"Employer page states application period closed"},
+    {"company":"Alokknight","url":"https://alokknight.com/careers/full-stack-developer-intern","reason":"Employer requires full-time 48 hours/week Monday-Saturday; conflicts with flexible schedule"},
+    {"company":"Alokknight","url":"https://alokknight.com/careers/ai-ml-intern","reason":"Employer requires full-time 48 hours/week Monday-Saturday; conflicts with flexible schedule"},
+    {"company":"Drivetrain","url":"https://jobs.lever.co/drivetrain/e2aafad8-a785-4515-9e3f-2b4981b727b8","reason":"Requires at least three years of software engineering experience"}
+  ],
+  "limitations": ["No internship satisfies every preference with published evidence", "No applications submitted", "No numeric fit scores generated", "Eight raw scanner hits held for missing location/level verification"]
+}
